@@ -108,7 +108,7 @@ jobs:
         run: npm ci
 
       - name: Open or update the Version packages pull request
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           version: npm run changeset:version
           commit: "chore(release): version packages"
