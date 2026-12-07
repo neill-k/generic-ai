@@ -12,8 +12,8 @@
   "dependencies": {
     "@generic-ai/plugin-workspace-fs": "0.0.0",
     "@generic-ai/sdk": "0.0.0",
-    "@sinclair/typebox": "^0.34.49",
-    "docx": "^9.16.1",
+    "@sinclair/typebox": "^0.34.52",
+    "docx": "^9.16.2",
     "fflate": "^0.8.3",
     "mammoth": "^1.13.0",
     "unpdf": "^2.2.3"
