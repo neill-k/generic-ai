@@ -11,8 +11,8 @@
   ],
   "dependencies": {
     "@generic-ai/sdk": "0.0.0",
-    "@sinclair/typebox": "0.34.49",
-    "hono": "^4.12.15"
+    "@sinclair/typebox": "0.34.52",
+    "hono": "^4.13.23"
   },
   "license": "MIT",
   "genericAi": {
