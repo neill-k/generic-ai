@@ -16,7 +16,7 @@
     "docx": "^9.16.1",
     "fflate": "^0.8.3",
     "mammoth": "^1.13.0",
-    "unpdf": "^2.2.3"
+    "unpdf": "^3.0.0"
   },
   "license": "MIT",
   "genericAi": {
